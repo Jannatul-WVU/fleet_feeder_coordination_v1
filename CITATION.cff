@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these data or results, please cite the paper."
+title: "Coordinating Heterogeneous Electric Fleets on Shared Power Distribution Feeders Considering Economic and Resilience Value: data and results"
+authors:
+  - family-names: Adan
+    given-names: Jannatul
+    affiliation: West Virginia University
+  - family-names: Srivastava
+    given-names: Anurag K.
+    affiliation: West Virginia University
+date-released: 2026-12-28
+license: CC-BY-4.0

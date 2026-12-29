@@ -1,0 +1,4 @@
+level,highest_low_pct,at_low,lowest_high_pct,at_high,fleets_days,outside_50
+F1,45.57505347073692,SCHOOL fall_school,69.7863014090047,TRANSIT fall_peak_growth,24,0
+F2,45.57505347073692,SCHOOL fall_school,69.40895645115017,TRANSIT fall_peak_growth,24,0
+F3,36.69816451807551,TRANSIT fall_peak_growth,45.51597588804484,SCHOOL fall_nonschool,24,2

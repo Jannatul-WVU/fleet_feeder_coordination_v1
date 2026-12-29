@@ -1,0 +1,6 @@
+The data and results produced in this work (folders results/ and figures/, and the case files in data/cases/
+to the extent they are the authors' work) are licensed under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Third-party inputs (NREL SMART-DS, NREL NSRDB, AC Transit GTFS, PG&E tariff) remain under their own terms;
+see DATA_PROVENANCE.md.

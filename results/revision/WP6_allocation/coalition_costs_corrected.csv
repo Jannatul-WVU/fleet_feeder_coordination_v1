@@ -1,0 +1,33 @@
+day,level,coalition,area_fleet_cost,saving_vs_M1
+fall_school,F1,(none: M1),3881.8,0.0
+fall_school,F1,TRANSIT,3881.8,0.0
+fall_school,F1,SCHOOL,3918.8,-37.0
+fall_school,F1,TRUCK,3879.9,1.9
+fall_school,F1,TRANSIT-SCHOOL,3918.8,-37.0
+fall_school,F1,TRANSIT-TRUCK,3879.9,1.9
+fall_school,F1,SCHOOL-TRUCK,3876.2,5.6
+fall_school,F1,TRANSIT-SCHOOL-TRUCK,3876.2,5.6
+fall_school,F3,(none: M1),3881.8,0.0
+fall_school,F3,TRANSIT,3881.8,0.0
+fall_school,F3,SCHOOL,3446.6,435.2
+fall_school,F3,TRUCK,3879.9,1.9
+fall_school,F3,TRANSIT-SCHOOL,3446.1,435.7
+fall_school,F3,TRANSIT-TRUCK,3879.9,1.9
+fall_school,F3,SCHOOL-TRUCK,3477.6,404.2
+fall_school,F3,TRANSIT-SCHOOL-TRUCK,3445.1,436.7
+fall_peak,F1,(none: M1),6580.4,0.0
+fall_peak,F1,TRANSIT,6580.4,-0.0
+fall_peak,F1,SCHOOL,6615.9,-35.5
+fall_peak,F1,TRUCK,3896.5,2683.9
+fall_peak,F1,TRANSIT-SCHOOL,6615.9,-35.5
+fall_peak,F1,TRANSIT-TRUCK,3896.5,2683.9
+fall_peak,F1,SCHOOL-TRUCK,3908.3,2672.1
+fall_peak,F1,TRANSIT-SCHOOL-TRUCK,3908.3,2672.1
+fall_peak,F3,(none: M1),6580.4,0.0
+fall_peak,F3,TRANSIT,6580.4,0.0
+fall_peak,F3,SCHOOL,6170.0,410.4
+fall_peak,F3,TRUCK,3896.5,2683.9
+fall_peak,F3,TRANSIT-SCHOOL,6167.5,412.9
+fall_peak,F3,TRANSIT-TRUCK,3896.5,2683.9
+fall_peak,F3,SCHOOL-TRUCK,3501.8,3078.6
+fall_peak,F3,TRANSIT-SCHOOL-TRUCK,3516.7,3063.8

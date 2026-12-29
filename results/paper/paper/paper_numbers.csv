@@ -1,0 +1,64 @@
+name,value,unit,source
+buses_reduced,119.0,,grid.json
+branches_reduced,120.0,,grid.json
+trips_transit_fall_school,25.0,trips,case file
+trips_school_fall_school,148.0,trips,case file
+trips_truck_fall_school,50.0,trips,case file
+band_common_low_F1,45.57505347073692,% of battery,03b: highest band low end over fleets and days
+band_common_high_F1,69.7863014090047,% of battery,03b: lowest band high end over fleets and days
+band_common_low_F2,45.57505347073692,% of battery,03b: highest band low end over fleets and days
+band_common_high_F2,69.40895645115017,% of battery,03b: lowest band high end over fleets and days
+band_common_low_F3,36.69816451807551,% of battery,03b: highest band low end over fleets and days
+band_common_high_F3,45.51597588804484,% of battery,03b: lowest band high end over fleets and days
+efeas_SCHOOL_F1_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_SCHOOL_F1_max,5.0,% of battery,"03c fleet mean, highest day type"
+efeas_TRANSIT_F1_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRANSIT_F1_max,34.38404559050741,% of battery,"03c fleet mean, highest day type"
+efeas_TRUCK_F1_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRUCK_F1_max,5.0,% of battery,"03c fleet mean, highest day type"
+efeas_SCHOOL_F2_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_SCHOOL_F2_max,5.0,% of battery,"03c fleet mean, highest day type"
+efeas_TRANSIT_F2_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRANSIT_F2_max,7.675891673819408,% of battery,"03c fleet mean, highest day type"
+efeas_TRUCK_F2_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRUCK_F2_max,5.0,% of battery,"03c fleet mean, highest day type"
+efeas_SCHOOL_F3_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_SCHOOL_F3_max,5.0,% of battery,"03c fleet mean, highest day type"
+efeas_TRANSIT_F3_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRANSIT_F3_max,7.675891673819726,% of battery,"03c fleet mean, highest day type"
+efeas_TRUCK_F3_min,5.0,% of battery,"03c fleet mean, lowest day type"
+efeas_TRUCK_F3_max,5.0,% of battery,"03c fleet mean, highest day type"
+price_floor_F1_max,2777.7170915005263,$/day,03c: extra cost of a day started at E_feas vs at the target
+price_floor_F2_max,5527.00079162448,$/day,03c: extra cost of a day started at E_feas vs at the target
+price_floor_F3_max,5530.492975179659,$/day,03c: extra cost of a day started at E_feas vs at the target
+c1_save_full_min,2879.7515639138874,$/day,C1
+c1_save_full_max,11737.302286377875,$/day,C1
+c1_save_full_pct_min,43.91016564173972,%,C1
+c1_save_full_pct_max,72.63789842696829,%,C1
+c1_overage_share_min,83.44789600698296,%,C1
+c1_overage_share_max,98.76505130028394,%,C1
+c1_save_pror_min,246.30467806163415,$/day,C1
+c1_save_pror_max,547.7653295605578,$/day,C1
+c1_v2g_value_school_min,391.66762173781217,$/day,C1
+c1_v2g_value_school_max,431.11145356073393,$/day,C1
+c1_v2g_value_parked_min,985.5346097162403,$/day,C1
+c1_v2g_value_parked_max,1016.5224470333194,$/day,C1
+c1_rho_f0_max,2.7921802690705477,x rating,C1
+c1_rho_f13_max,0.983692763097256,x rating,C1
+c1_gap_max,0.0004875498367287,,C1
+c3_f2_extra_at_50,1223.1575063733035,$/day,C3
+c3_away_at_50,8844.768830333644,kWh,C3
+c3_f1_unserved_at_50,,kWh,C3
+c4a_cap100_f1_extra,110.3104704557336,$/day,C4a
+c4a_cap100_f3_extra,126.928207967052,$/day,C4a
+p20uhs2_no_fleet_peak_kw,17677.36263143438,kW,fall school
+p20uhs2_no_fleet_peak_clock_h,15.0,h,fall school
+c5_no_fleet_path_peak,1.1279942235876437,x rating,C5 fall peak
+c5_wattev_export_fewest_kw,358.30472090369625,kW,C5 rescue
+c7_per_bus_fall_school,5.825830453522633,$/bus/day,C7
+c7_per_bus_fall_nonschool,13.207948178774602,$/bus/day,C7
+c7_per_bus_summer,13.45337360855695,$/bus/day,C7
+depot_save_F1_min,44.098127209196264,$/day,"C1, depot meter"
+depot_save_F1_max,210.64122760132432,$/day,"C1, depot meter"
+depot_save_F1_pct_min,1.5106310353576171,%,"C1, depot meter"
+depot_save_F1_pct_max,4.069064846976928,%,"C1, depot meter"

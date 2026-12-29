@@ -1,0 +1,17 @@
+day,level,operator,shapley_saving,saving_alone,individually_rational,in_core,grand,m1
+fall_school,F1,TRANSIT,0.0,0.0,True,,,
+fall_school,F1,SCHOOL,-16.7,-37.0,True,,,
+fall_school,F1,TRUCK,22.2,1.9,True,,,
+fall_school,F1,ALL,5.6,,,True,3876.2,3881.8
+fall_school,F3,TRANSIT,10.9,0.0,True,,,
+fall_school,F3,SCHOOL,429.7,435.2,False,,,
+fall_school,F3,TRUCK,-3.9,1.9,False,,,
+fall_school,F3,ALL,436.7,,,False,3445.1,3881.8
+fall_peak,F1,TRANSIT,0.0,-0.0,True,,,
+fall_peak,F1,SCHOOL,-23.7,-35.5,True,,,
+fall_peak,F1,TRUCK,2695.8,2683.9,True,,,
+fall_peak,F1,ALL,2672.1,,,True,3908.3,6580.4
+fall_peak,F3,TRANSIT,-4.5,0.0,False,,,
+fall_peak,F3,SCHOOL,398.0,410.4,False,,,
+fall_peak,F3,TRUCK,2670.3,2683.9,False,,,
+fall_peak,F3,ALL,3063.8,,,False,3516.7,6580.4

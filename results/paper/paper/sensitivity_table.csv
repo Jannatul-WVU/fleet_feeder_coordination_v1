@@ -1,0 +1,12 @@
+case,F1,met_F1,F3,met_F3
+PV 0\% of feeder peak,-1.9012923648697324,True,39.361999009153806,True
+PV 25\%,-4.282139315880613,True,-13.585965137841413,True
+PV 50\%,-4.282139315910172,True,-25.585965137870517,True
+Cloudy day,65.92142628706642,True,86.06668398532202,True
+Fleet energy $-20$\%,-770.0225215721875,True,-773.7562442800845,True
+Fleet energy $+20$\%,786.534506186028,True,826.6522436974337,True
+"Flexible connection, largest change (E7)",2.71919999999227,True,34.99999999976717,True
+"No FM Coliseum, fall school (S2)",,True,15.499999999796273,True
+"Ports, port power or site import $\pm$ (E6), largest change",22.416111189260846,True,30.787681371410144,True
+Division 4 port power $-50$\% (E6),,True,-1906.7393822734011,False
+"Overage over 30 days, fall school",5.820766091346741e-11,True,-0.5000000002037268,True
