@@ -4,7 +4,7 @@ Data, results and figure scripts for the paper
 
 > J. Adan and A. K. Srivastava, "Coordinating Heterogeneous Electric Fleets on Shared Power Distribution Feeders Considering Economic and Resilience Value," submitted to *Discover Energy* (Revision 1, December 2026).
 
-The paper schedules charging and vehicle-to-grid (V2G) export for transit buses, school buses and drayage trucks that share five feeders on four substations in East Oakland, California, with a mixed-integer linear program on a three-phase network and a subscription tariff. It evaluates the economic value of coordination over a billing month and its resilience value on strained days.
+The paper schedules charging and vehicle-to-grid (V2G) export for different fleet operators that share several feeders under multiple substations. The case study includes transit buses, school buses and drayage trucks sharing five feeders on four substations in East Oakland, California, with a mixed-integer linear program on a three-phase network and a subscription tariff. It evaluates the economic value of coordination over a billing month and its resilience value on strained days.
 
 **Code availability.** The model code (MILP, end-of-day energy method, fallback, rescue search, certificate, AC check) will be released in this repository on publication and archived on Zenodo with a DOI. Until then it is available to the editor and reviewers on request from the corresponding author.
 
