@@ -51,7 +51,7 @@ def month():
     ax[0].set(xlabel="day of October 2018", ylabel="running monthly peak, p20uhs2 (MW)", xlim=(1, 31))
     ax[1].set(xlabel="day of October 2018", ylabel="fleet bill to date (k\\$)", xlim=(1, 31))
     ax[0].text(31, sub["subscribed_kw[p20uhs2_1247]"] / 1e3 - 0.08, "F1 and F3 stay at it", ha="right", va="top", fontsize=6.3, color=OI["blue"])
-    ax[1].legend(*ax[0].get_legend_handles_labels(), loc="lower right", frameon=False, fontsize=6.3)
+    ax[0].legend(loc="center right", bbox_to_anchor=(1.0, 0.66), frameon=False, fontsize=6.3)
     h = pd.read_csv(B / "E_billing_horizon.csv")
     for day, c, nm in (("fall_school", OI["blue"], "base day"), ("fall_peak", OI["vermillion"], "peak day")):
         g = h[h.day == day]
@@ -68,7 +68,7 @@ def month():
     order = [("F0s", "Cheapest fixed roster (F0 spread)"), ("F0", "Fixed roster, timer (F0)"), ("F0a", "Fixed roster, on arrival"),
              ("M1", "Each operator alone on its own depot bill (M1)"), ("M2h", "M1 with hourly connection limits (M2)"),
              ("F1", "Coordinated timing (F1)"), ("F3", "Coordinated timing and school-bus V2G (F3)")]
-    lines = [r"\begin{widetable}[t]", r"\centering", r"\caption{October 2018 fleet bill by plan (31 days; energy, fees and the substation overage settled on the month's peak). Savings are against the cheapest roster and against M1. Lines: days with a branch above its rating, and the worst loading.}\label{tab:month}",
+    lines = [r"\begin{widetable}[t]", r"\centering", r"\caption{October 2018 fleet bill by plan (31 days; energy, fees and the substation overage settled on the month's peak). Savings are against the cheapest roster and against M1. Days over: days on which a branch exceeds its rating; worst loading: highest branch loading of the month.}\label{tab:month}",
              r"\footnotesize", r"\resizebox{\textwidth}{!}{%", r"\begin{tabular}{lrrrrrr}", r"\toprule",
              r"Plan & Total (\$) & Overage (\$) & \multicolumn{2}{c}{Saving vs} & Days & Worst \\", r"& & & F0s & M1 & over & loading \\", r"\midrule"]
     for lv, nm in order:
@@ -109,7 +109,7 @@ def rescue():
                 continue
             cap, kw = int(str(r.key)[-2:]), int(float(r.rating_kw))
             other[kw][cap] = int(r.fewest) if r.plan_with_all and r.path_all == "hard" and r.fewest == r.fewest else None
-    series = [("250 kW trucks / 150 kW transit (paper)", paper, OI["blue"], "o"), ("125 kW", other[125], OI["green"], "s"), ("60 kW", other[60], OI["vermillion"], "D")]
+    series = [("250 kW trucks / 150 kW transit (base)", paper, OI["blue"], "o"), ("125 kW", other[125], OI["green"], "s"), ("60 kW", other[60], OI["vermillion"], "D")]
     fig, ax = plt.subplots(figsize=(3.6, 2.5))
     for nm, m, c, mk in series:
         caps = sorted(m, reverse=True)
